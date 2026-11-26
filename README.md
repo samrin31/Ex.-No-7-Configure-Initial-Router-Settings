@@ -1,5 +1,5 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
+# Date: 26.11.2026
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -84,6 +84,10 @@ ________________________________________
 •	MOTD banner display<br>
 •	Password prompts<br>
 •	Saved configuration in NVRAM and flash<br>
+<img width="1912" height="1017" alt="Screenshot 2026-11-26 181619" src="https://github.com/user-attachments/assets/d495d293-06cc-4840-b947-b2e9a3036f63" />
+<img width="1917" height="1015" alt="Screenshot 2026-11-26 181645" src="https://github.com/user-attachments/assets/aff94582-850f-410c-975f-1d5bdfddf62e" />
+<img width="1917" height="1013" alt="Screenshot 2026-11-26 181751" src="https://github.com/user-attachments/assets/6e3e7562-3b33-438f-8840-e47f99ce598d" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
